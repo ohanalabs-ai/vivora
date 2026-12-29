@@ -32,7 +32,7 @@ python-socketio==5.11.0
 # and the cache_control parameter used in app/services/llm.py
 anthropic>=0.45.0
 openai>=1.50.0
-transformers==5.2.0
+transformers==5.25.0
 accelerate>=0.34.0
 diffusers==0.29.0
 # Required by the MuseTalk lip-sync worker's import path (audio_processor / utils);
