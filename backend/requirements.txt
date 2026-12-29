@@ -1,7 +1,7 @@
 fastapi>=0.115.2,<1.0.0
 uvicorn[standard]==0.27.0
 python-multipart>=0.0.18
-python-jose[cryptography]==3.3.0
+python-jose[cryptography]==3.5.0
 # bcrypt used directly for password hashing — passlib 1.7.4 (2020) is
 # incompatible with bcrypt 5.x and is unmaintained, so we dropped it.
 bcrypt>=4.1.0
